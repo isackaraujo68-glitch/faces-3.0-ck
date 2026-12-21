@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<files>
+  <file name="Faces3.0.iso" source="original">
+    <mtime>1697817555</mtime>
+    <size>605513728</size>
+    <md5>6819d409df2d624a9b98a03f491dabed</md5>
+    <crc32>94b9acbc</crc32>
+    <sha1>82e52fe81a4bf606f12af056f39c71a5b6bee4c4</sha1>
+    <format>ISO Image</format>
+    <filecount>383</filecount>
+  </file>
+  <file name="__ia_thumb.jpg" source="original">
+    <mtime>1794741430</mtime>
+    <size>12474</size>
+    <md5>f3d76af58bcd16a610304dac97279c69</md5>
+    <crc32>af2ac9bb</crc32>
+    <sha1>0e84276d94cd0cf6590f7ad93818a8295de3e7d1</sha1>
+    <format>Item Tile</format>
+    <rotation>0</rotation>
+  </file>
+  <file name="faces-3.0_archive.torrent" source="metadata">
+    <btih>fc269e853d5bd5a0c197a3987b79b1b9f4fbf9ec</btih>
+    <mtime>1797411299</mtime>
+    <size>25221</size>
+    <md5>cdffbf1f487227737eb10b148b47cea5</md5>
+    <crc32>169bf3be</crc32>
+    <sha1>dfb300e6f37c2e525ab0fd4720e0cfe813752dce</sha1>
+    <format>Archive BitTorrent</format>
+  </file>
+  <file name="faces-3.0_files.xml" source="original">
+    <format>Metadata</format>
+    <md5>e480e4ef090478e9e06c5d026bda53c2</md5>
+    <summation>md5</summation>
+  </file>
+  <file name="faces-3.0_meta.sqlite" source="original">
+    <mtime>1697817589</mtime>
+    <size>20480</size>
+    <md5>90b7e6ebc1e55093973ccd205d3a8c8c</md5>
+    <crc32>07e7cdb6</crc32>
+    <sha1>f8c7dedc7a56b30bde206533f953cc9f0993260f</sha1>
+    <format>Metadata</format>
+  </file>
+  <file name="faces-3.0_meta.xml" source="original">
+    <mtime>1697824669</mtime>
+    <size>840</size>
+    <md5>79aeea47d2cf5e9fb551d7cccf876683</md5>
+    <crc32>c3d9601b</crc32>
+    <sha1>b824d4038895edc764e6cc8a251c1213a05f1dea</sha1>
+    <format>Metadata</format>
+  </file>
+  <file name="faces-3.0_reviews.xml" source="original">
+    <mtime>1797411296</mtime>
+    <size>500</size>
+    <md5>e3f400c92c1f0d1ddf44db7f2cfa5917</md5>
+    <crc32>a55400a9</crc32>
+    <sha1>73e320db585541e4718bbb25ce901f27561c6392</sha1>
+    <format>Metadata</format>
+  </file>
+  <file name="faces.png" source="original">
+    <mtime>1697817581</mtime>
+    <size>86344</size>
+    <md5>35fca3c3497a1bd47345a6dffce51dda</md5>
+    <crc32>8d1a7e19</crc32>
+    <sha1>b2212160c7554bbb2af790e6ddd45c7e9a6ac8ba</sha1>
+    <format>PNG</format>
+  </file>
+  <file name="faces_thumb.jpg" source="derivative">
+    <format>JPEG Thumb</format>
+    <original>faces.png</original>
+    <mtime>1697817756</mtime>
+    <size>9480</size>
+    <md5>9f034d9ab359aa43d0238106cb102ed6</md5>
+    <crc32>087db069</crc32>
+    <sha1>2193c7ad36f3310041a58389f36eb1d52f747f35</sha1>
+  </file>
+</files>
